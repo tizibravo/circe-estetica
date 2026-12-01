@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+
+  --color-circe-ink: #1B090C;
+  --color-circe-surface: #2B1015;
+  --color-circe-light: #FBF9FA;
+  --color-circe-mauve: #EBD8E0;
+  --color-circe-crimson: #C42B30;
+  --color-circe-crimson-dark: #9E1F24;
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+    font-family: var(--font-sans);
+    background-color: #1B090C;
+    color: #FBF9FA;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-editorial {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Ocultar barra de scroll en galería horizontal táctil manteniendo funcionalidad */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
